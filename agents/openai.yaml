@@ -1,0 +1,4 @@
+interface:
+  display_name: "MMD 手臂躯体避让"
+  short_description: "用 Blender MCP 修复手臂与躯体穿模，缩幅、去抖并精简动作层。"
+  default_prompt: "用 $fix-motion 检查当前 Blender 工程的手臂躯体穿模，把必要的小幅修正写入独立合并层。"
